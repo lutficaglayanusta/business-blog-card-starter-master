@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+}
+body{
+    font-family: "Lato", sans-serif;
+    background-color: #F2F5F9;
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+p{
+    font-size: 1rem;
+}
+h1{
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    max-width: 1300px;
+    margin: 0 auto;
+    margin-top: 1rem;
+    background-color: white;
+    width:20%;
+}
+.container .content{
+    padding: 1.2rem;
+}
+.container .hero-image{
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+.container .avatar-image{
+    width: 10%;
+    border-radius: 50%;
+    border: 2px solid gray;
+    margin-top: 1rem;
+}
+.container .description{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+.container .info-text{
+    color:#4A5567;
+}
+.container .customer{
+    color: #4A5567;
+}
+@media screen and (min-width:768px) and (max-width:1280px){
+    html{
+        font-size: 20px;
+    }
+    .container{
+        max-width: 768px;
+        width: 60%;
+    }
+}
+@media screen and (max-width:600px){
+    .container{
+        max-width: 375px;
+        width: 90%;
+    }
+    
+}
